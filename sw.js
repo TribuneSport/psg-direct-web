@@ -1,6 +1,6 @@
 // Réseau d'abord ; la copie enregistrée ne sert que hors connexion.
-const CACHE = "psg-v1";
-const DATA = ["/api/live-score", "/api/match-center", "/api/calendar", "/api/standings", "/api/articles"];
+const CACHE = "psg-v2";
+const DATA = ["/api/live-score", "/api/match-center", "/api/calendar", "/api/standings", "/api/articles", "/api/scorers"];
 
 self.addEventListener("install", (e) => {
   self.skipWaiting();
